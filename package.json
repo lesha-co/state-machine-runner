@@ -1,0 +1,16 @@
+{
+  "name": "2025-08-state-machine-runner",
+  "version": "1.0.0",
+  "main": "dist/runner.js",
+  "type": "module",
+  "scripts": {
+    "start": "rm -rf dist && tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
